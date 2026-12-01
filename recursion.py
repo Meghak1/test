@@ -1,3 +1,5 @@
+#head recursion, 1st job then function
+
 count = 0
 
 def func():
